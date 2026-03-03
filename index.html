@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Medical Dietetics Care | Evidence-Based Nutrition</title>
+  <meta name="description" content="Global Medical Dietetics Care provides personalized medical nutrition therapy, clinical nutrition counseling, and therapeutic diet planning for better health everywhere." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="pulse-ring"></div>
+      <i class="fa-solid fa-staff-snake loader-icon"></i>
+      <p class="loader-text">Global Medical Dietetics Care</p>
+    </div>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <i class="fa-solid fa-staff-snake"></i>
+        <span>GMDC</span>
+      </a>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#locations" class="nav-link">Locations</a></li>
+        <li><a href="#appointment" class="nav-link">Appointment</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Dark/Light Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO / HOME ===================== -->
+  <section id="home" class="section section--dark hero">
+    <div class="hero-bg-parallax" data-parallax="0.3"></div>
+    <div class="container hero-content">
+      <div class="fade-in">
+        <p class="hero-tagline">Evidence-Based Nutrition for Better Health Everywhere.</p>
+        <h1 class="hero-title">Personalized Medical<br />Nutrition Therapy</h1>
+        <p class="hero-description">
+          We provide comprehensive clinical dietetics services tailored to your unique health needs.
+          Our team of certified nutrition professionals delivers evidence-based dietary interventions
+          to help you achieve optimal health outcomes.
+        </p>
+        <a href="#appointment" class="btn btn--primary">Book Consultation</a>
+      </div>
+    </div>
+    <!-- Decorative elements -->
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT US ===================== -->
+  <section id="about" class="section section--light">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">About Us</p>
+        <h2 class="section-title">What Is Medical Dietetics?</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <p>
+            Medical Dietetics is a specialized field of healthcare that applies the science of nutrition
+            to the prevention, management, and treatment of diseases. Our practitioners — registered
+            dietitians and clinical nutritionists — use evidence-based protocols to create individualized
+            nutrition plans that support medical treatments and improve patient outcomes.
+          </p>
+          <p>
+            At <strong>Global Medical Dietetics Care</strong>, we believe that nutrition is a fundamental
+            pillar of health. Our approach integrates thorough <em>Nutrition Assessment</em>, personalized
+            <em>Diet Planning</em>, and targeted <em>Therapeutic Diets</em> to address a wide spectrum
+            of health conditions — from chronic diseases to post-surgical recovery.
+          </p>
+          <p>
+            We are committed to <strong>patient-centered care</strong>, ensuring that every dietary plan
+            respects cultural preferences, lifestyle factors, and individual goals while adhering to the
+            highest standards of clinical evidence.
+          </p>
+        </div>
+        <div class="about-pillars fade-in">
+          <div class="pillar">
+            <div class="pillar-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+            <h3>Nutrition Assessment</h3>
+            <p>Comprehensive evaluation of dietary intake, body composition, and metabolic biomarkers to identify nutritional risks.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon"><i class="fa-solid fa-utensils"></i></div>
+            <h3>Diet Planning</h3>
+            <p>Individualized meal plans designed around your medical needs, food preferences, and daily routine.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Therapeutic Diets</h3>
+            <p>Medically prescribed diets for managing conditions such as diabetes, kidney disease, and cardiovascular disorders.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services" class="section section--dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Our Services</p>
+        <h2 class="section-title">Specialized Nutrition Care</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+          <h3>Diabetes Management</h3>
+          <p>Customized dietary strategies for Type 1, Type 2, and gestational diabetes to optimize glycemic control and reduce complications.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+        <!-- Service Card 2 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-kidneys"></i></div>
+          <h3>Renal Diet Therapy</h3>
+          <p>Specialized nutrition plans for chronic kidney disease patients, managing electrolyte balance, protein intake, and fluid restrictions.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+        <!-- Service Card 3 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-heart"></i></div>
+          <h3>Cardiac Nutrition</h3>
+          <p>Heart-healthy dietary plans focused on lipid management, sodium reduction, and anti-inflammatory nutrition for cardiovascular wellness.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+        <!-- Service Card 4 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-weight-scale"></i></div>
+          <h3>Weight Management</h3>
+          <p>Evidence-based weight loss and maintenance programs combining caloric planning, behavioral strategies, and ongoing support.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+        <!-- Service Card 5 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-baby"></i></div>
+          <h3>Pediatric Nutrition</h3>
+          <p>Age-appropriate nutrition guidance for infants, children, and adolescents, addressing growth, allergies, and developmental needs.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+        <!-- Service Card 6 -->
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Clinical Nutrition Counseling</h3>
+          <p>One-on-one consultations providing personalized dietary education, motivational support, and long-term habit change strategies.</p>
+          <a href="#appointment" class="btn btn--outline btn--sm">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOCATIONS ===================== -->
+  <section id="locations" class="section section--light">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Where We Serve</p>
+        <h2 class="section-title">Our Locations</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card fade-in">
+          <div class="location-icon"><i class="fa-solid fa-hospital"></i></div>
+          <h3>Hospitals</h3>
+          <p>In-patient and out-patient dietetic services integrated within hospital multidisciplinary care teams.</p>
+        </div>
+        <div class="location-card fade-in">
+          <div class="location-icon"><i class="fa-solid fa-house-medical"></i></div>
+          <h3>Clinics</h3>
+          <p>Private and group-practice clinics offering focused nutrition consultations and follow-up care.</p>
+        </div>
+        <div class="location-card fade-in">
+          <div class="location-icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+          <h3>Community Health Centers</h3>
+          <p>Community-based nutrition programs, workshops, and public health outreach for underserved populations.</p>
+        </div>
+        <div class="location-card fade-in">
+          <div class="location-icon"><i class="fa-solid fa-laptop-medical"></i></div>
+          <h3>Online Telehealth</h3>
+          <p>Virtual consultations accessible worldwide, delivering the same expert care from the comfort of your home.</p>
+        </div>
+      </div>
+      <!-- Map placeholder -->
+      <div class="map-placeholder fade-in">
+        <div class="map-inner">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <p>Interactive Map — Service Locations Worldwide</p>
+          <span class="map-note">Map integration available upon deployment</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== APPOINTMENT ===================== -->
+  <section id="appointment" class="section section--dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-label">Get Started</p>
+        <h2 class="section-title">Book an Appointment</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="appointment-wrapper fade-in">
+        <div class="appointment-info">
+          <h3>Schedule Your Consultation</h3>
+          <p>
+            Take the first step toward better health. Fill out the form and our team will
+            get back to you within 24 hours to confirm your appointment.
+          </p>
+          <ul class="appointment-benefits">
+            <li><i class="fa-solid fa-circle-check"></i> Free initial assessment</li>
+            <li><i class="fa-solid fa-circle-check"></i> Personalized nutrition plan</li>
+            <li><i class="fa-solid fa-circle-check"></i> Follow-up support included</li>
+            <li><i class="fa-solid fa-circle-check"></i> In-person or telehealth options</li>
+          </ul>
+        </div>
+        <form id="appointment-form" class="appointment-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Full Name</label>
+            <input type="text" id="form-name" name="name" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Email Address</label>
+            <input type="email" id="form-email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="form-location">Preferred Location</label>
+            <select id="form-location" name="location" required>
+              <option value="" disabled selected>Select a location</option>
+              <option value="hospital">Hospital</option>
+              <option value="clinic">Clinic</option>
+              <option value="community">Community Health Center</option>
+              <option value="telehealth">Online Telehealth</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="form-condition">Health Condition</label>
+            <input type="text" id="form-condition" name="condition" placeholder="e.g. Diabetes, Heart Disease" required />
+          </div>
+          <div class="form-group form-group--full">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="4" placeholder="Tell us about your health goals or concerns..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Submit Appointment</button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER / CONTACT ===================== -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <i class="fa-solid fa-staff-snake"></i>
+            <span>Global Medical Dietetics Care</span>
+          </a>
+          <p class="footer-tagline">Evidence-Based Nutrition for Better Health Everywhere.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#locations">Locations</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> contact@gmdc-care.com</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (800) 555-GMDC</li>
+            <li><i class="fa-solid fa-location-dot"></i> New York, NY — USA</li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Global Medical Dietetics Care. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
